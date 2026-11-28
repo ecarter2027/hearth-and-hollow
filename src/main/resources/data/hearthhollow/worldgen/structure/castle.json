@@ -1,0 +1,7 @@
+{
+  "type": "hearthhollow:castle",
+  "biomes": "#hearthhollow:has_structure/castle",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

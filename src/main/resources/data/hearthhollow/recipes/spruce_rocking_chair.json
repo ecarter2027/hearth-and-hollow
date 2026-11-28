@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "P  ",
+    "PWP",
+    "LSL"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:spruce_planks"
+    },
+    "W": {
+      "item": "minecraft:green_wool"
+    },
+    "L": {
+      "item": "minecraft:stripped_spruce_log"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:spruce_rocking_chair",
+    "count": 1
+  }
+}

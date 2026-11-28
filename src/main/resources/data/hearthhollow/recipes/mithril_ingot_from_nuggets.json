@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "hearthhollow:mithril_nugget"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:mithril_ingot"
+  }
+}

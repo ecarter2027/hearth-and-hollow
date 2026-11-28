@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "directory",
+      "source": "door_leaf",
+      "prefix": "door_leaf/"
+    }
+  ]
+}

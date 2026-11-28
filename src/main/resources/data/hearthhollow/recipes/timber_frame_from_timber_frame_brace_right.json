@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "hearthhollow:timber_frame_brace_right"
+    }
+  ],
+  "result": {
+    "item": "hearthhollow:timber_frame",
+    "count": 1
+  }
+}

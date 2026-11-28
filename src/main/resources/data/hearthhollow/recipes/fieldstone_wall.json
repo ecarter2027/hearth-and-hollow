@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "TTT",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "hearthhollow:fieldstone"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:fieldstone_wall",
+    "count": 6
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "hearthhollow:blocks/cheese_wheel",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "hearthhollow:cheese_wheel",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "hearthhollow:cheese_wheel",
+                  "properties": {
+                    "bites": "0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

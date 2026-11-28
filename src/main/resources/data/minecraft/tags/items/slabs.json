@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "hearthhollow:clay_shingle_slab",
+    "hearthhollow:fieldstone_slab",
+    "hearthhollow:mossy_fieldstone_slab",
+    "hearthhollow:slate_shingle_slab",
+    "hearthhollow:thatch_slab"
+  ]
+}

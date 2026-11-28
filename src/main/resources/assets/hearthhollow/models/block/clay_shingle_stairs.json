@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "hearthhollow:block/clay_shingles",
+    "top": "hearthhollow:block/clay_shingles",
+    "side": "hearthhollow:block/clay_shingles"
+  }
+}

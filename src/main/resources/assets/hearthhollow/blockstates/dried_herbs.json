@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/dried_herbs"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/dried_herbs",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/dried_herbs",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/dried_herbs",
+      "y": 270
+    }
+  }
+}

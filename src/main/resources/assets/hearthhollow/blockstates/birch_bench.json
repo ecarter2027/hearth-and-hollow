@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/birch_bench"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/birch_bench",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/birch_bench",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/birch_bench",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "hearthhollow:mithril_axe",
+    "hearthhollow:mithril_hoe",
+    "hearthhollow:mithril_pickaxe",
+    "hearthhollow:mithril_shovel",
+    "hearthhollow:mithril_sword"
+  ]
+}

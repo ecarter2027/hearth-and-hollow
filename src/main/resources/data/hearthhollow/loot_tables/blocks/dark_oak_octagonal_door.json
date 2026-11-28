@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hearthhollow:dark_oak_octagonal_door"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "hearthhollow:dark_oak_octagonal_door",
+          "properties": {
+            "x": "1",
+            "y": "0"
+          }
+        }
+      ]
+    }
+  ],
+  "random_sequence": "hearthhollow:blocks/dark_oak_octagonal_door"
+}

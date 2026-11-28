@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CCC",
+    "NIN",
+    " N "
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:candle"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:candelabra",
+    "count": 1
+  }
+}

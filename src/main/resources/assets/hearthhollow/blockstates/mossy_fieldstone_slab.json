@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "hearthhollow:block/mossy_fieldstone_slab"
+    },
+    "type=top": {
+      "model": "hearthhollow:block/mossy_fieldstone_slab_top"
+    },
+    "type=double": {
+      "model": "hearthhollow:block/mossy_fieldstone"
+    }
+  }
+}

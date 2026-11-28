@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/spruce_kitchen_counter"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/spruce_kitchen_counter",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/spruce_kitchen_counter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/spruce_kitchen_counter",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/red_footstool"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/red_footstool",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/red_footstool",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/red_footstool",
+      "y": 270
+    }
+  }
+}

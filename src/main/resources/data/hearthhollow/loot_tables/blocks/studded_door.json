@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "hearthhollow:blocks/studded_door",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hearthhollow:studded_door",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "hearthhollow:studded_door",
+              "properties": {
+                "half": "lower"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

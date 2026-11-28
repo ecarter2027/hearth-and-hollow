@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "hearthhollow:slate_shingles"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:slate_shingle_slab",
+    "count": 6
+  }
+}

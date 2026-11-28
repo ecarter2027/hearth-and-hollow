@@ -1,0 +1,7 @@
+{
+  "type": "hearthhollow:floating_islands",
+  "biomes": "#hearthhollow:has_structure/floating_islands",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

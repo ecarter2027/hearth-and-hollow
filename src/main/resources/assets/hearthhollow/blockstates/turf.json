@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "hearthhollow:block/turf"
+      },
+      {
+        "model": "hearthhollow:block/turf",
+        "y": 90
+      },
+      {
+        "model": "hearthhollow:block/turf",
+        "y": 180
+      },
+      {
+        "model": "hearthhollow:block/turf",
+        "y": 270
+      }
+    ]
+  }
+}

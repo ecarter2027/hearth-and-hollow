@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "hearthhollow:block/timber_frame_cross"
+  }
+}

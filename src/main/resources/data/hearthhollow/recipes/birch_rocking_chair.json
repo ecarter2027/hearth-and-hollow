@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "P  ",
+    "PWP",
+    "LSL"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:birch_planks"
+    },
+    "W": {
+      "item": "minecraft:yellow_wool"
+    },
+    "L": {
+      "item": "minecraft:stripped_birch_log"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:birch_rocking_chair",
+    "count": 1
+  }
+}

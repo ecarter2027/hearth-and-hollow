@@ -1,0 +1,7 @@
+{
+  "type": "hearthhollow:pit_mine",
+  "biomes": "#hearthhollow:has_structure/pit_mine",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/hanging_pots"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/hanging_pots",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/hanging_pots",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/hanging_pots",
+      "y": 270
+    }
+  }
+}

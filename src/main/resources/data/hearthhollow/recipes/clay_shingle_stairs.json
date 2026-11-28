@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "T  ",
+    "TT ",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "hearthhollow:clay_shingles"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:clay_shingle_stairs",
+    "count": 4
+  }
+}

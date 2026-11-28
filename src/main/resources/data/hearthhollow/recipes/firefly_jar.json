@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " P ",
+    "GLG",
+    " G "
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:spruce_planks"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "L": {
+      "item": "minecraft:glow_berries"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:firefly_jar",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/stripped_spruce_log",
+    "ring": "minecraft:block/stripped_spruce_log",
+    "fill": "hearthhollow:block/wattle_and_daub"
+  },
+  "elements": []
+}

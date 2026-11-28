@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/spruce_nightstand"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/spruce_nightstand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/spruce_nightstand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/spruce_nightstand",
+      "y": 270
+    }
+  }
+}

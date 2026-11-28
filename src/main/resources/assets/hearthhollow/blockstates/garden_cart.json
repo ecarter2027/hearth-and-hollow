@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/garden_cart"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/garden_cart",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/garden_cart",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/garden_cart",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "hearthhollow:block/mossy_fieldstone",
+    "top": "hearthhollow:block/mossy_fieldstone",
+    "side": "hearthhollow:block/mossy_fieldstone"
+  }
+}

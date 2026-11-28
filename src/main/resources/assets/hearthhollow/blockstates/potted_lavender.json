@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/potted_lavender"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/potted_lavender",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/potted_lavender",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/potted_lavender",
+      "y": 270
+    }
+  }
+}

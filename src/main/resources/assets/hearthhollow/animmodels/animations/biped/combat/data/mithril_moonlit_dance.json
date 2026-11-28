@@ -1,0 +1,52 @@
+{
+  "trail_effects": [
+    {
+      "start_time": 0.13,
+      "end_time": 0.22,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand"
+    },
+    {
+      "start_time": 0.39,
+      "end_time": 0.48,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_L",
+      "item_skin_hand": "off_hand"
+    },
+    {
+      "start_time": 0.72,
+      "end_time": 1.21,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand"
+    },
+    {
+      "start_time": 0.72,
+      "end_time": 1.21,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_L",
+      "item_skin_hand": "off_hand"
+    },
+    {
+      "start_time": 1.33,
+      "end_time": 1.44,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand"
+    },
+    {
+      "start_time": 1.33,
+      "end_time": 1.44,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_L",
+      "item_skin_hand": "off_hand"
+    }
+  ]
+}

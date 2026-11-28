@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " N ",
+    "CIC",
+    " C "
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:chain"
+    },
+    "C": {
+      "item": "minecraft:candle"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:chandelier",
+    "count": 1
+  }
+}

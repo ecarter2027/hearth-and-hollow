@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "hearthhollow:slate_shingles"
+  },
+  "result": "hearthhollow:slate_shingle_slab",
+  "count": 2
+}

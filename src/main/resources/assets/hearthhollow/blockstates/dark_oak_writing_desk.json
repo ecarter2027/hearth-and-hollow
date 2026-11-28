@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/dark_oak_writing_desk"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/dark_oak_writing_desk",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/dark_oak_writing_desk",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/dark_oak_writing_desk",
+      "y": 270
+    }
+  }
+}

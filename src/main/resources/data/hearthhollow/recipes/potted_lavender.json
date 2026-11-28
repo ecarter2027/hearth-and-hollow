@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:terracotta"
+    },
+    {
+      "item": "minecraft:lilac"
+    }
+  ],
+  "result": {
+    "item": "hearthhollow:potted_lavender",
+    "count": 1
+  }
+}

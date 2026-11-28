@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "hearthhollow:mossy_fieldstone"
+  },
+  "result": "hearthhollow:mossy_fieldstone_slab",
+  "count": 2
+}

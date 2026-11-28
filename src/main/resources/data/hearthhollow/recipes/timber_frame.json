@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SDS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "D": {
+      "item": "hearthhollow:wattle_and_daub"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:timber_frame",
+    "count": 1
+  }
+}

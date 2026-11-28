@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "hearthhollow:block/thatch_slab"
+    },
+    "type=top": {
+      "model": "hearthhollow:block/thatch_slab_top"
+    },
+    "type=double": {
+      "model": "hearthhollow:block/thatch"
+    }
+  }
+}

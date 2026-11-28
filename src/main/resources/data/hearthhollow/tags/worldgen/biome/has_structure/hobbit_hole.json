@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:badlands",
+    "minecraft:birch_forest",
+    "minecraft:cherry_grove",
+    "minecraft:desert",
+    "minecraft:flower_forest",
+    "minecraft:forest",
+    "minecraft:meadow",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:plains",
+    "minecraft:savanna",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_taiga",
+    "minecraft:sunflower_plains",
+    "minecraft:taiga",
+    "minecraft:windswept_hills",
+    "minecraft:wooded_badlands"
+  ]
+}

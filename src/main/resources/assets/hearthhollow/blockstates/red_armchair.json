@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/red_armchair"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/red_armchair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/red_armchair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/red_armchair",
+      "y": 270
+    }
+  }
+}

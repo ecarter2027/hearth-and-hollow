@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/candelabra"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/candelabra",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/candelabra",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/candelabra",
+      "y": 270
+    }
+  }
+}

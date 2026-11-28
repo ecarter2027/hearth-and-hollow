@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hearthhollow:yellow_hobbit_door"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "hearthhollow:yellow_hobbit_door",
+          "properties": {
+            "x": "1",
+            "y": "0"
+          }
+        }
+      ]
+    }
+  ],
+  "random_sequence": "hearthhollow:blocks/yellow_hobbit_door"
+}

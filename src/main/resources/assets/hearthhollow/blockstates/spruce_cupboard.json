@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/spruce_cupboard"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/spruce_cupboard",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/spruce_cupboard",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/spruce_cupboard",
+      "y": 270
+    }
+  }
+}

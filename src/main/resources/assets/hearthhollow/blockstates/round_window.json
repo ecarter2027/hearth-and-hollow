@@ -1,0 +1,1219 @@
+{
+  "variants": {
+    "facing=north,gw=1,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x2_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x2_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x2_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x2_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x2_0_1"
+    },
+    "facing=east,gw=1,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x2_0_1",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x2_0_1",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x2_0_1",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x3_0_0"
+    },
+    "facing=east,gw=1,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x3_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x3_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/1x3_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x3_0_1"
+    },
+    "facing=east,gw=1,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x3_0_1",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x3_0_1",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x3_0_1",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x3_0_2"
+    },
+    "facing=east,gw=1,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x3_0_2",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x3_0_2",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x3_0_2",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_1_0"
+    },
+    "facing=east,gw=2,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_1_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_1_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x1_1_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_0_0"
+    },
+    "facing=east,gw=2,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_0_1"
+    },
+    "facing=east,gw=2,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_0_1",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_0_1",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_0_1",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_1_0"
+    },
+    "facing=east,gw=2,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_1_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_1_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x2_1_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_1_1"
+    },
+    "facing=east,gw=2,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_1_1",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_1_1",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x2_1_1",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_0_0"
+    },
+    "facing=east,gw=2,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_0_1"
+    },
+    "facing=east,gw=2,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_0_1",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_0_1",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_0_1",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_0_2"
+    },
+    "facing=east,gw=2,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_0_2",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_0_2",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_0_2",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_1_0"
+    },
+    "facing=east,gw=2,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_1_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_1_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/2x3_1_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_1_1"
+    },
+    "facing=east,gw=2,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_1_1",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_1_1",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/2x3_1_1",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_1_2"
+    },
+    "facing=east,gw=2,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_1_2",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_1_2",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/2x3_1_2",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_0_0"
+    },
+    "facing=east,gw=3,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_1_0"
+    },
+    "facing=east,gw=3,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_1_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_1_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_1_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_2_0"
+    },
+    "facing=east,gw=3,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_2_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_2_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x1_2_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_0_0"
+    },
+    "facing=east,gw=3,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_0_1"
+    },
+    "facing=east,gw=3,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_0_1",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_0_1",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_0_1",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_1_0"
+    },
+    "facing=east,gw=3,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_1_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_1_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_1_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_1_1"
+    },
+    "facing=east,gw=3,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_1_1",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_1_1",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_1_1",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_2_0"
+    },
+    "facing=east,gw=3,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_2_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_2_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x2_2_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_2_1"
+    },
+    "facing=east,gw=3,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_2_1",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_2_1",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x2_2_1",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_0_0"
+    },
+    "facing=east,gw=3,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=0,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_0_1"
+    },
+    "facing=east,gw=3,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_0_1",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_0_1",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_0_1",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_0_2"
+    },
+    "facing=east,gw=3,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_0_2",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_0_2",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_0_2",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_1_0"
+    },
+    "facing=east,gw=3,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_1_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_1_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_1_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_1_1"
+    },
+    "facing=east,gw=3,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_1_1",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_1_1",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_1_1",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_1_2"
+    },
+    "facing=east,gw=3,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_1_2",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_1_2",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_1_2",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_2_0"
+    },
+    "facing=east,gw=3,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_2_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_2_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/3x3_2_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_2_1"
+    },
+    "facing=east,gw=3,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_2_1",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_2_1",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/3x3_2_1",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_2_2"
+    },
+    "facing=east,gw=3,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_2_2",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_2_2",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/3x3_2_2",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=1,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=1,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=1,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=1,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=1,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=2,gy=0": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=2,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=2,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=2,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=2,gh=3,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=0,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=1,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=2,gy=1": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=1,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=0,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=1,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    },
+    "facing=north,gw=3,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0"
+    },
+    "facing=east,gw=3,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 90
+    },
+    "facing=south,gw=3,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 180
+    },
+    "facing=west,gw=3,gh=2,gx=2,gy=2": {
+      "model": "hearthhollow:block/round_window/1x1_0_0",
+      "y": 270
+    }
+  }
+}

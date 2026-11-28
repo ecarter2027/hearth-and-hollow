@@ -1,0 +1,128 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+version = mod_version
+group = mod_group_id
+
+// Release jars build in their own folder (gradle build -Prelease), so building never touches the classes a
+// running dev game (runClient, which loads straight from build/) is using.
+if (project.hasProperty('release')) {
+    layout.buildDirectory = file('build-release')
+}
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            // info, not debug: writing every debug line to the console costs frames in a heavily modded dev run
+            property 'forge.logging.console.level', 'info'
+            // Oculus and Embeddium (dev shader testing) ship mixins; remap their refmaps for the dev environment.
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+        client {
+            args '--username', project.findProperty('dev_username') ?: 'Dev'
+            // plenty of memory for Distant Horizons, and a G1 collector tuned for short pauses on a big heap
+            // dev only: the log says why each hobbit warren spot was or wasn't used
+            jvmArgs '-Dhearthhollow.debugWarrens=true'
+            jvmArgs '-Xms2G', "-Xmx${project.findProperty('dev_memory') ?: '4G'}",
+                    '-XX:+UseG1GC', '-XX:+ParallelRefProcEnabled', '-XX:MaxGCPauseMillis=50', '-XX:+UnlockExperimentalVMOptions',
+                    '-XX:+DisableExplicitGC', '-XX:G1NewSizePercent=30', '-XX:G1MaxNewSizePercent=40', '-XX:G1HeapRegionSize=16M',
+                    '-XX:G1ReservePercent=20', '-XX:InitiatingHeapOccupancyPercent=15', '-XX:+AlwaysPreTouch'
+        }
+        server {
+            args '--nogui'
+        }
+    }
+}
+
+mixin {
+    add sourceSets.main, "${mod_id}.refmap.json"
+    config "${mod_id}.mixins.json"
+}
+
+repositories {
+    // dev-only mods (WorldEdit), loaded into runClient and never bundled
+    flatDir { dir 'devmods' }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+
+    // dev launches only: WorldEdit for building test houses quickly (never part of the mod jar)
+    if (project.findProperty('dev_with_worldedit') == 'true') {
+        runtimeOnly fg.deobf("local:worldedit-mod:${worldedit_version}")
+    }
+    // dev launches only: Oculus + Embeddium, to see the mod under shader packs (packs go in run/shaderpacks)
+    if (project.findProperty('dev_with_shaders') == 'true') {
+        runtimeOnly fg.deobf("local:embeddium:${embeddium_version}")
+        runtimeOnly fg.deobf("local:oculus-mc1.20.1:${oculus_version}")
+    }
+    // dev launches only: Distant Horizons and its SeedGen add-on (jars in devmods)
+    if (project.findProperty('dev_with_dh') == 'true') {
+        runtimeOnly fg.deobf("local:DistantHorizons:${dh_version}")
+        runtimeOnly fg.deobf("local:dh-seedgen:${dh_seedgen_version}")
+    }
+    // dev launches only: Haubna's Physics Mod Pro (the user's own copy, in devmods)
+    if (project.findProperty('dev_with_physics') == 'true') {
+        runtimeOnly fg.deobf("local:physicsmod:${physicsmod_version}")
+    }
+    // Epic Fight: compiled against for the mithril sword's moveset (an optional extra, never bundled or required);
+    // loaded into dev launches with dev_with_epicfight
+    compileOnly fg.deobf("local:epicfight:${epicfight_version}")
+    if (project.findProperty('dev_with_epicfight') == 'true') {
+        runtimeOnly fg.deobf("local:epicfight:${epicfight_version}")
+    }
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version: forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors: mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : mod_authors,
+                'MixinConfigs'            : "${mod_id}.mixins.json",
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "hearthhollow:block/crate",
+    "side": "hearthhollow:block/crate",
+    "top": "hearthhollow:block/crate_top"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.hearthhollow.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "hearthhollow.refmap.json",
+  "mixins": ["BlockStateBaseMixin"],
+  "injectors": {"defaultRequire": 1}
+}

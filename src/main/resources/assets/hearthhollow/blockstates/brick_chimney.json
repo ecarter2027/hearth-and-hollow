@@ -1,0 +1,98 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "top": "false"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney"
+      }
+    },
+    {
+      "when": {
+        "top": "true"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_top"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "top": "false"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side_top"
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "top": "false"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "top": "false"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "top": "false"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "top": "true"
+      },
+      "apply": {
+        "model": "hearthhollow:block/brick_chimney_side_top",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hearthhollow:mithril_boots",
+    "hearthhollow:mithril_chestplate",
+    "hearthhollow:mithril_helmet",
+    "hearthhollow:mithril_leggings"
+  ]
+}

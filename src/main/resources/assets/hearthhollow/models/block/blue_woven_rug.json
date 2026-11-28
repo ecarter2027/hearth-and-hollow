@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "hearthhollow:block/blue_woven_rug"
+  }
+}

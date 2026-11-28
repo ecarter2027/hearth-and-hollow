@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "hearthhollow:block/slate_shingle_slab"
+    },
+    "type=top": {
+      "model": "hearthhollow:block/slate_shingle_slab_top"
+    },
+    "type=double": {
+      "model": "hearthhollow:block/slate_shingles"
+    }
+  }
+}

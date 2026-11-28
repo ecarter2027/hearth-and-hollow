@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "hearthhollow:block/fieldstone",
+    "top": "hearthhollow:block/fieldstone",
+    "side": "hearthhollow:block/fieldstone"
+  }
+}

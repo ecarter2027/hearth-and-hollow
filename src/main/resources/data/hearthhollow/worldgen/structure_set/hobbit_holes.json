@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "hearthhollow:burrow",
+      "weight": 4
+    },
+    {
+      "structure": "hearthhollow:hobbit_hole",
+      "weight": 3
+    },
+    {
+      "structure": "hearthhollow:smial",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 28,
+    "separation": 12,
+    "salt": 736251
+  }
+}

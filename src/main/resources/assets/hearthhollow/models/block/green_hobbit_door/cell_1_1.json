@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/stripped_oak_log",
+    "ring": "minecraft:block/stripped_oak_log",
+    "fill": "hearthhollow:block/fieldstone"
+  },
+  "elements": []
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/iron_sconce"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/iron_sconce",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/iron_sconce",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/iron_sconce",
+      "y": 270
+    }
+  }
+}

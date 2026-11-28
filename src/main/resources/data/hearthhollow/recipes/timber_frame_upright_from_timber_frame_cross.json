@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "hearthhollow:timber_frame_cross"
+    }
+  ],
+  "result": {
+    "item": "hearthhollow:timber_frame_upright",
+    "count": 1
+  }
+}

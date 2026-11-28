@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "forge:ores/mithril"
+  },
+  "result": "hearthhollow:mithril_ingot",
+  "experience": 1.0,
+  "cookingtime": 200
+}

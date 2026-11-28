@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "hearthhollow:block/slate_shingles",
+    "top": "hearthhollow:block/slate_shingles",
+    "side": "hearthhollow:block/slate_shingles"
+  }
+}

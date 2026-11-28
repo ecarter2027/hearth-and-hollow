@@ -1,0 +1,15 @@
+{
+  "type": "hearthhollow:mithril_sword",
+  "attributes": {
+    "one_hand": {
+      "armor_negation": 15.0,
+      "max_strikes": 1,
+      "impact": 0.9
+    },
+    "two_hand": {
+      "armor_negation": 15.0,
+      "max_strikes": 2,
+      "impact": 0.9
+    }
+  }
+}

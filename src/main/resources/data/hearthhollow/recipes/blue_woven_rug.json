@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CYC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:blue_carpet"
+    },
+    "Y": {
+      "item": "minecraft:yellow_carpet"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:blue_woven_rug",
+    "count": 3
+  }
+}

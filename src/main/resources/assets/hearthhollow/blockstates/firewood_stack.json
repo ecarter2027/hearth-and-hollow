@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/firewood_stack"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/firewood_stack",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/firewood_stack",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/firewood_stack",
+      "y": 270
+    }
+  }
+}

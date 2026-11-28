@@ -1,0 +1,11 @@
+build/
+build-release/
+run/
+runs/
+.gradle/
+.idea/
+out/
+devmods/
+*.log
+*.stackdump
+tools/*.png

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "hearthhollow:mossy_fieldstone"
+    }
+  },
+  "result": {
+    "item": "hearthhollow:mossy_fieldstone_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "hearthhollow:mithril_block"
+    }
+  ],
+  "result": {
+    "item": "hearthhollow:mithril_ingot",
+    "count": 9
+  }
+}

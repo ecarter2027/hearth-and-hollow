@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "hearthhollow:blocks/stew_pot",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "hearthhollow:stew_pot",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "hearthhollow:stew_pot",
+                  "properties": {
+                    "bites": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:cauldron"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

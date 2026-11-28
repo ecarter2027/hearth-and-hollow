@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hearthhollow:block/oak_dresser"
+    },
+    "facing=east": {
+      "model": "hearthhollow:block/oak_dresser",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hearthhollow:block/oak_dresser",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hearthhollow:block/oak_dresser",
+      "y": 270
+    }
+  }
+}

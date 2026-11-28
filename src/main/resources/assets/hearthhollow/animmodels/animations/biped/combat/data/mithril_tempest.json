@@ -1,0 +1,28 @@
+{
+  "trail_effects": [
+    {
+      "start_time": 0.12,
+      "end_time": 0.21,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand"
+    },
+    {
+      "start_time": 0.37,
+      "end_time": 0.77,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand"
+    },
+    {
+      "start_time": 0.99,
+      "end_time": 1.11,
+      "interpolations": 8,
+      "lifetime": 5,
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand"
+    }
+  ]
+}

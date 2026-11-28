@@ -1,0 +1,437 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/terracotta",
+    "pot": "minecraft:block/terracotta",
+    "soil": "minecraft:block/rooted_dirt",
+    "plant": "hearthhollow:block/lavender"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        6,
+        12
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#pot",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#soil"
+        },
+        "north": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#pot"
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#pot"
+        },
+        "west": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#pot"
+        },
+        "east": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#pot"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        6,
+        3.5
+      ],
+      "to": [
+        12.5,
+        7,
+        4.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            3.5,
+            11.5,
+            12.5,
+            12.5
+          ],
+          "texture": "#pot"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            3.5,
+            12.5,
+            4.5
+          ],
+          "texture": "#pot"
+        },
+        "north": {
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "west": {
+          "uv": [
+            3.5,
+            9,
+            4.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "east": {
+          "uv": [
+            11.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        6,
+        11.5
+      ],
+      "to": [
+        12.5,
+        7,
+        12.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            3.5,
+            3.5,
+            12.5,
+            4.5
+          ],
+          "texture": "#pot"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            11.5,
+            12.5,
+            12.5
+          ],
+          "texture": "#pot"
+        },
+        "north": {
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "west": {
+          "uv": [
+            11.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "east": {
+          "uv": [
+            3.5,
+            9,
+            4.5,
+            10
+          ],
+          "texture": "#pot"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        6,
+        4.5
+      ],
+      "to": [
+        4.5,
+        7,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            3.5,
+            4.5,
+            4.5,
+            11.5
+          ],
+          "texture": "#pot"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            4.5,
+            4.5,
+            11.5
+          ],
+          "texture": "#pot"
+        },
+        "north": {
+          "uv": [
+            11.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "south": {
+          "uv": [
+            3.5,
+            9,
+            4.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            9,
+            11.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "east": {
+          "uv": [
+            4.5,
+            9,
+            11.5,
+            10
+          ],
+          "texture": "#pot"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        6,
+        4.5
+      ],
+      "to": [
+        12.5,
+        7,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            11.5,
+            4.5,
+            12.5,
+            11.5
+          ],
+          "texture": "#pot"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            4.5,
+            12.5,
+            11.5
+          ],
+          "texture": "#pot"
+        },
+        "north": {
+          "uv": [
+            3.5,
+            9,
+            4.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "south": {
+          "uv": [
+            11.5,
+            9,
+            12.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "west": {
+          "uv": [
+            4.5,
+            9,
+            11.5,
+            10
+          ],
+          "texture": "#pot"
+        },
+        "east": {
+          "uv": [
+            4.5,
+            9,
+            11.5,
+            10
+          ],
+          "texture": "#pot"
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        6,
+        8
+      ],
+      "to": [
+        14.5,
+        16,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#plant"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#plant"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        1.5,
+        6,
+        8
+      ],
+      "to": [
+        14.5,
+        16,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#plant"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#plant"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": -45,
+        "rescale": false
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

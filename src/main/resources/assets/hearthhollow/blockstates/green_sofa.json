@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,part=single": {
+      "model": "hearthhollow:block/green_sofa_single"
+    },
+    "facing=east,part=single": {
+      "model": "hearthhollow:block/green_sofa_single",
+      "y": 90
+    },
+    "facing=south,part=single": {
+      "model": "hearthhollow:block/green_sofa_single",
+      "y": 180
+    },
+    "facing=west,part=single": {
+      "model": "hearthhollow:block/green_sofa_single",
+      "y": 270
+    },
+    "facing=north,part=left": {
+      "model": "hearthhollow:block/green_sofa_left"
+    },
+    "facing=east,part=left": {
+      "model": "hearthhollow:block/green_sofa_left",
+      "y": 90
+    },
+    "facing=south,part=left": {
+      "model": "hearthhollow:block/green_sofa_left",
+      "y": 180
+    },
+    "facing=west,part=left": {
+      "model": "hearthhollow:block/green_sofa_left",
+      "y": 270
+    },
+    "facing=north,part=middle": {
+      "model": "hearthhollow:block/green_sofa_middle"
+    },
+    "facing=east,part=middle": {
+      "model": "hearthhollow:block/green_sofa_middle",
+      "y": 90
+    },
+    "facing=south,part=middle": {
+      "model": "hearthhollow:block/green_sofa_middle",
+      "y": 180
+    },
+    "facing=west,part=middle": {
+      "model": "hearthhollow:block/green_sofa_middle",
+      "y": 270
+    },
+    "facing=north,part=right": {
+      "model": "hearthhollow:block/green_sofa_right"
+    },
+    "facing=east,part=right": {
+      "model": "hearthhollow:block/green_sofa_right",
+      "y": 90
+    },
+    "facing=south,part=right": {
+      "model": "hearthhollow:block/green_sofa_right",
+      "y": 180
+    },
+    "facing=west,part=right": {
+      "model": "hearthhollow:block/green_sofa_right",
+      "y": 270
+    }
+  }
+}

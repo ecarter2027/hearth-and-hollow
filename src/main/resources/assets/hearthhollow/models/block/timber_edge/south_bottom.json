@@ -1,0 +1,33 @@
+{
+  "textures": {
+    "particle": "hearthhollow:block/timber_edge_bottom",
+    "e": "hearthhollow:block/timber_edge_bottom"
+  },
+  "render_type": "minecraft:cutout",
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#e",
+          "cullface": "south"
+        }
+      }
+    }
+  ]
+}
